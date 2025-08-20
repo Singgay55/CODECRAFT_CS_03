@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Task 03 — Simple TCP Port Scanner (CodeCraft Internship)
+Task 03 — TCP Port Scanner (CodeCraft Internship)
 Author: Qammar Abbas
 Description:
   A fast, lightweight TCP port scanner with optional banner grabbing and CSV output.

@@ -1,1 +1,4 @@
-## No external packages required
+## 🛠 Requirements
+- Python 3.8+
+- No external libraries needed (uses Python standard library)
+
